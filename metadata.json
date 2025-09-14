@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of Gemini Sales Order Assistant",
+  "description": "An intelligent sales order creation tool that processes voice commands and handwritten notes. It leverages AI to understand varied dialects and scan documents, matching requests to your company's product inventory to generate accurate sales orders.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
